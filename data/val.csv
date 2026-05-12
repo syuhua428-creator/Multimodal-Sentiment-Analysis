@@ -1,0 +1,4 @@
+image_path,text,label
+data/images/14.jpg,图片和实物差距很大，不推荐,negative
+data/images/3.jpg,服务态度很好，整体体验很满意,positive
+data/images/10.jpg,功能正常，但没有特别突出的地方,neutral

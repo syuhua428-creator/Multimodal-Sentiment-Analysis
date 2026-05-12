@@ -1,0 +1,13 @@
+image_path,text,label
+data/images/12.jpg,服务态度不好，使用后非常失望,negative
+data/images/8.jpg,产品还可以，暂时没有发现明显问题,neutral
+data/images/1.jpg,这件商品质量很好，使用体验不错,positive
+data/images/15.jpg,使用体验很差，问题比较多,negative
+data/images/4.jpg,包装完整，物流很快，值得推荐,positive
+data/images/7.jpg,内容比较普通，没有明显情绪倾向,neutral
+data/images/13.jpg,质量不太好，和描述不一致,negative
+data/images/2.jpg,图片很好看，文案也很积极，感觉很喜欢,positive
+data/images/5.jpg,效果比预期好，下次还会购买,positive
+data/images/11.jpg,物流太慢了，包装也破损，体验很差,negative
+data/images/9.jpg,体验中规中矩，符合基本预期,neutral
+data/images/6.jpg,整体感觉一般，没有特别满意也没有特别失望,neutral
